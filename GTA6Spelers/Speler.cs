@@ -34,12 +34,12 @@ namespace GTA6Spelers
             return Missies.Count;
         }
 
-        private Speler()
+        public Speler()
         {
 
         }
 
-        private Speler(int id, string gamertag, string voornaam, string achternaam)
+        public Speler(int id, string gamertag, string voornaam, string achternaam)
         {
             id = Id;
             gamertag = Gamertag;

@@ -57,6 +57,7 @@ namespace GTA6Spelers
             lstSpelers.Name = "lstSpelers";
             lstSpelers.Size = new Size(255, 304);
             lstSpelers.TabIndex = 1;
+            lstSpelers.SelectedIndexChanged += lstSpelers_SelectedIndexChanged;
             // 
             // lblSpelerDetails
             // 
@@ -84,6 +85,7 @@ namespace GTA6Spelers
             lstMissies.Name = "lstMissies";
             lstMissies.Size = new Size(327, 304);
             lstMissies.TabIndex = 4;
+            lstMissies.SelectedIndexChanged += lstMissies_SelectedIndexChanged;
             // 
             // lblMissieDetails
             // 
